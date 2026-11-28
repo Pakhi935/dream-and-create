@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="as">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream & Create</title>
+<style>
+:root{--purple:#7450b8;--deep:#39245f;--pale:#f5f0ff;--ink:#28233a;--muted:#6c667d}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Assamese","Noto Sans",sans-serif;background:#fcfbff;color:var(--ink);line-height:1.65}
+header{position:sticky;top:0;background:rgba(252,251,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid #eee8f8;z-index:10}
+.nav{max-width:1050px;margin:auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-weight:800;color:var(--deep);letter-spacing:.4px}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{font-size:.92rem;text-decoration:none;color:var(--muted);font-weight:600}
+nav a:hover{color:var(--purple)}
+main{max-width:1050px;margin:auto;padding:24px 20px}
+.hero{background:linear-gradient(135deg,#eee5ff,#f8f5ff 60%,#e8f5ff);border-radius:26px;padding:58px 28px;text-align:center;overflow:hidden}
+.tag{display:inline-block;background:white;color:var(--purple);padding:6px 14px;border-radius:99px;font-size:.85rem;font-weight:700}
+h1{font-size:clamp(2.3rem,7vw,4rem);line-height:1.12;margin:18px 0;color:var(--deep)}
+.hero p{max-width:620px;margin:0 auto 24px;color:#5c5271;font-size:1.08rem}
+.btn{display:inline-block;background:var(--purple);color:white;text-decoration:none;padding:12px 20px;border-radius:12px;font-weight:700}
+section{padding:40px 0}
+.section-title{margin:0 0 8px;font-size:1.7rem;color:var(--deep)}
+.intro{color:var(--muted);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:white;border:1px solid #eee8f7;border-radius:18px;padding:20px;box-shadow:0 5px 20px rgba(60,35,95,.04)}
+.card .emoji{font-size:1.8rem}
+.card h3{margin:8px 0;color:var(--deep)}
+.card p{margin:0;color:var(--muted)}
+.about{background:#fff;border:1px solid #eee8f7;border-radius:20px;padding:24px}
+.note{background:var(--pale);padding:16px;border-radius:14px;color:#55426f}
+footer{text-align:center;color:var(--muted);padding:25px 20px;border-top:1px solid #eee8f7}
+.small{font-size:.9rem}
+@media(max-width:650px){.nav{align-items:flex-start;flex-direction:column}nav{gap:10px}.hero{padding:42px 18px}main{padding:18px 14px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="logo">✦ DREAM &amp; CREATE</div>
+    <nav>
+      <a href="#home">Home</a><a href="#study">Study</a><a href="#ideas">Ideas</a><a href="#blog">Blog</a><a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <span class="tag">LEARN • GROW • INSPIRE</span>
+    <h1>Dream Big.<br>Create More.</h1>
+    <p>শিকোঁ, নিজৰ বিকাশ ঘটাওঁ আৰু নতুন সম্ভাৱনা সৃষ্টি কৰোঁ। জ্ঞান, সৃষ্টিশীলতা আৰু সপোনৰ এক সৰু জগতলৈ স্বাগতম।</p>
+    <a class="btn" href="#explore">Explore My Website →</a>
+  </section>
+
+  <section id="explore">
+    <h2 class="section-title">Explore</h2>
+    <p class="intro">ইয়াত কি কি পাব পাৰিবা?</p>
+    <div class="grid">
+      <article class="card" id="study"><div class="emoji">📚</div><h3>Study Corner</h3><p>পঢ়াৰ নোটছ, প্ৰশ্নোত্তৰ, revision tips আৰু learning resources.</p></article>
+      <article class="card" id="ideas"><div class="emoji">💡</div><h3>My Ideas</h3><p>নতুন চিন্তা, সৰু প্ৰজেক্ট, উদ্ভাৱন আৰু সৃষ্টিশীল পৰিকল্পনা.</p></article>
+      <article class="card" id="blog"><div class="emoji">✍️</div><h3>My Blog</h3><p>মোৰ চিন্তা, অভিজ্ঞতা, গল্প আৰু অনুপ্ৰেৰণামূলক লেখা.</p></article>
+      <article class="card"><div class="emoji">🌱</div><h3>Growth &amp; Goals</h3><p>দক্ষতা শিকা, লক্ষ্য নিৰ্ধাৰণ আৰু আত্মবিকাশৰ যাত্ৰা.</p></article>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About This Website</h2>
+    <div class="about">
+      <p><strong>Dream &amp; Create</strong> হৈছে শিকিবলৈ, সৃষ্টিশীল হ'বলৈ আৰু নিজৰ সপোনৰ দিশে আগবাঢ়িবলৈ তৈয়াৰ কৰা এটা ব্যক্তিগত learning space.</p>
+      <p>এই Website-ৰ উদ্দেশ্য হৈছে জ্ঞান ভাগ-বতৰা কৰা, নতুন Ideas প্ৰকাশ কৰা আৰু আনকো নিজৰ লক্ষ্যৰ বাবে চেষ্টা কৰিবলৈ উৎসাহিত কৰা।</p>
+      <div class="note">“সৰু সৰু পদক্ষেপেও এদিন ডাঙৰ সপোনৰ ওচৰলৈ লৈ যায়।”</div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Coming Soon ✨</h2>
+    <p class="intro">এই Website-টো ধীৰে ধীৰে নতুন content-ৰে উন্নত কৰা হ'ব।</p>
+    <div class="grid">
+      <article class="card"><h3>📄 Free Learning Notes</h3><p>সহজ ভাষাত তৈয়াৰ কৰা study notes.</p></article>
+      <article class="card"><h3>🧠 Quiz &amp; Practice</h3><p>নিজৰ জ্ঞান পৰীক্ষা কৰিবলৈ সৰু quiz.</p></article>
+      <article class="card"><h3>🌟 Project Showcase</h3><p>নতুন project আৰু সৃষ্টিশীল কামৰ পৰিচয়.</p></article>
+    </div>
+  </section>
+</main>
+<footer>
+  <div>✦ DREAM &amp; CREATE</div>
+  <p class="small">Learn • Grow • Inspire</p>
+  <p class="small">Personal learning website. Keep private information off public pages.</p>
+</footer>
+</body>
+</html>
